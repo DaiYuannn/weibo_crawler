@@ -1,0 +1,146 @@
+2025-08-18 15:10:51,382 - INFO - 成功加载 7 个关键词
+2025-08-18 15:10:51,382 - INFO - 开始爬取关键词: 人工智能
+2025-08-18 15:10:51,382 - INFO - 爬取第 1 页
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:52,806 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,748 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,749 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,749 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,750 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,750 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:55,750 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:10:59,298 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:01,929 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:05,562 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:09,908 - INFO - 爬取第 2 页
+2025-08-18 15:11:17,448 - INFO - 开始爬取关键词: 深度学习
+2025-08-18 15:11:17,448 - INFO - 爬取第 1 页
+2025-08-18 15:11:20,632 - INFO - 爬取第 2 页
+2025-08-18 15:11:20,790 - WARNING - 搜索 '深度学习' 返回错误: {'ok': 0, 'msg': '这里还没有内容', 'data': {'cards': []}}
+2025-08-18 15:11:20,790 - WARNING - 关键词 '深度学习' 第 2 页没有数据
+2025-08-18 15:11:25,314 - INFO - 开始爬取关键词: Python编程
+2025-08-18 15:11:25,314 - INFO - 爬取第 1 页
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:26,339 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:28,646 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:31,726 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:35,880 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:40,217 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:44,160 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:47,210 - ERROR - 解析评论时出错: 'str' object has no attribute 'get'
+2025-08-18 15:11:50,438 - WARNING - 获取评论失败: {'ok': 0, 'msg': '还没有人评论哦~快来抢沙发！'}
+2025-08-18 15:11:57,003 - INFO - 爬取第 2 页
+2025-08-18 15:26:25,181 - INFO - 成功加载 7 个关键词
+2025-08-18 15:26:25,181 - INFO - 开始爬取关键词: 人工智能
+2025-08-18 15:26:25,181 - INFO - 爬取第 1 页
+2025-08-18 15:26:46,709 - INFO - 爬取第 2 页
+2025-08-18 15:26:55,030 - INFO - 开始爬取关键词: 深度学习
+2025-08-18 15:26:55,030 - INFO - 爬取第 1 页
+2025-08-18 15:26:58,325 - INFO - 爬取第 2 页
+2025-08-18 15:26:58,483 - WARNING - 搜索 '深度学习' 返回错误: {'ok': 0, 'msg': '这里还没有内容', 'data': {'cards': []}}
+2025-08-18 15:26:58,483 - WARNING - 关键词 '深度学习' 第 2 页没有数据
+2025-08-18 15:27:01,535 - INFO - 开始爬取关键词: Python编程
+2025-08-18 15:27:01,535 - INFO - 爬取第 1 页
+2025-08-18 15:27:27,073 - INFO - 爬取第 2 页
+2025-08-18 15:27:35,696 - INFO - 开始爬取关键词: 科技新闻
+2025-08-18 15:27:35,696 - INFO - 爬取第 1 页
+2025-08-18 15:28:09,017 - INFO - 爬取第 2 页
+2025-08-18 15:28:18,305 - INFO - 开始爬取关键词: 互联网
+2025-08-18 15:28:18,305 - INFO - 爬取第 1 页
+2025-08-18 15:28:53,802 - INFO - 爬取第 2 页
+2025-08-18 15:29:02,868 - INFO - 开始爬取关键词: 云计算
+2025-08-18 15:29:02,868 - INFO - 爬取第 1 页
+2025-08-18 15:29:31,945 - INFO - 爬取第 2 页
+2025-08-18 15:29:40,242 - INFO - 开始爬取关键词: 大数据
+2025-08-18 15:29:40,242 - INFO - 爬取第 1 页
+2025-08-18 15:30:06,995 - INFO - 爬取第 2 页
+2025-08-18 15:30:15,145 - INFO - 数据已保存到 weibo_data_20250818_153015.csv
+2025-08-18 15:30:15,145 - INFO - 爬取完成，共获得 605 条数据
+2025-08-18 15:30:23,554 - INFO - 数据已保存到 test_weibo_data.csv
+2025-08-18 15:30:32,033 - INFO - 数据已保存到 test_weibo_data.csv
+2025-08-18 15:33:11,998 - INFO - 成功加载 7 个关键词
+2025-08-18 15:33:11,998 - INFO - 开始爬取关键词: 人工智能
+2025-08-18 15:33:11,998 - INFO - 爬取第 1 页
+2025-08-18 15:33:25,771 - WARNING - 获取评论失败: {'ok': 0, 'msg': '还没有人评论哦~快来抢沙发！'}
+2025-08-18 15:33:28,719 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:33:32,381 - INFO - 爬取第 2 页
+2025-08-18 15:33:44,319 - INFO - 开始爬取关键词: 深度学习
+2025-08-18 15:33:44,319 - INFO - 爬取第 1 页
+2025-08-18 15:33:49,048 - INFO - 爬取第 2 页
+2025-08-18 15:33:49,169 - WARNING - 搜索 '深度学习' 返回错误: {'ok': 0, 'msg': '这里还没有内容', 'data': {'cards': []}}
+2025-08-18 15:33:49,175 - WARNING - 关键词 '深度学习' 第 2 页没有数据
+2025-08-18 15:33:54,295 - INFO - 开始爬取关键词: Python编程
+2025-08-18 15:33:54,295 - INFO - 爬取第 1 页
+2025-08-18 15:34:10,943 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:34:14,772 - INFO - 爬取第 2 页
+2025-08-18 15:34:26,669 - INFO - 开始爬取关键词: 科技新闻
+2025-08-18 15:34:26,669 - INFO - 爬取第 1 页
+2025-08-18 15:34:45,757 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:34:48,899 - INFO - 爬取第 2 页
+2025-08-18 15:34:58,558 - INFO - 开始爬取关键词: 互联网
+2025-08-18 15:34:58,558 - INFO - 爬取第 1 页
+2025-08-18 15:35:14,877 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:35:19,109 - INFO - 爬取第 2 页
+2025-08-18 15:35:29,427 - INFO - 开始爬取关键词: 云计算
+2025-08-18 15:35:29,427 - INFO - 爬取第 1 页
+2025-08-18 15:35:47,201 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:35:50,445 - INFO - 爬取第 2 页
+2025-08-18 15:35:59,848 - INFO - 开始爬取关键词: 大数据
+2025-08-18 15:35:59,848 - INFO - 爬取第 1 页
+2025-08-18 15:36:13,699 - INFO - 已处理 5 条微博，跳过剩余
+2025-08-18 15:36:18,650 - INFO - 爬取第 2 页
+2025-08-18 15:36:29,871 - INFO - 数据已保存到 weibo_data_20250818_153629.csv
+2025-08-18 15:36:29,871 - INFO - 爬取完成，共获得 83 条数据
